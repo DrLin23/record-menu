@@ -26,7 +26,9 @@ and the most-wanted ones rise to the top.
   container healthcheck; `compose.yaml` for local runs.
 - **CI/CD** — GitHub Actions: lint / typecheck / test / build + a docker build on
   every pull request, and a release workflow that publishes the image to GHCR on
-  every merge to `main`.
+  every merge to `main`. **Dependabot** opens weekly PRs to patch dependencies
+  (npm, GitHub Actions, Docker base image), and **branch protection** enforces
+  that every change to `main` goes through a reviewed PR with green CI.
 
 ## Roadmap
 
