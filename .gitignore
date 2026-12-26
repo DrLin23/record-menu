@@ -11,3 +11,12 @@
 
 # Node (web/ has its own ignore; this is a safety net for the root)
 node_modules/
+
+# Terraform: never commit state (can hold secrets) or the downloaded plugins.
+# DO commit .terraform.lock.hcl (pins provider versions) and the .tf files.
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
